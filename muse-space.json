@@ -1,0 +1,19 @@
+{
+  "spec": "1",
+  "name": "健康全景视图",
+  "version": "1.0.0",
+  "category": "健康",
+  "tags": [
+    "饮食记录",
+    "热量",
+    "Apple Health",
+    "体重趋势",
+    "睡眠"
+  ],
+  "summary": "饮食、活动消耗、体重与睡眠一屏看全",
+  "requiredApps": [
+    "Apple Health"
+  ],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
