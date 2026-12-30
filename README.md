@@ -2,7 +2,17 @@
 
 > 饮食、活动消耗、体重与睡眠一屏看全
 
-![封面](screenshots/01.png)
+![首页全景](screenshots/01.png)
+
+![每餐明细](screenshots/02.png)
+
+![活动与消耗](screenshots/03.png)
+
+![体重趋势](screenshots/04.png)
+
+![近几日热量](screenshots/05.png)
+
+![睡眠](screenshots/06.png)
 
 私人健康看板：记录每餐热量与蛋白/脂肪/碳水，对照活动消耗看热量盈余（红色）或缺口（绿色），并跟踪体重围度趋势与睡眠。适合想用 Muse 长期管理饮食与恢复的人。截图为示例数据示意图。
 
